@@ -1,0 +1,27 @@
+.profile {
+  padding: 20px;
+}
+
+.profile h2 {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.user {
+  display: flex;
+  gap: 12px;
+}
+
+.user img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.desc {
+  font-size: 13px;
+  margin-top: 20px;
+  color: #555;
+  line-height: 1.6;
+}
